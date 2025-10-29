@@ -1,2 +1,3 @@
-# s16serv.github.io
-server
+# SAUN-16 (server)
+
+cloud server for the SAUN-16 CPU Tester project.
