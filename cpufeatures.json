@@ -3,12 +3,20 @@
         "- CPU: main class to access CPU"
     ],
     "functions": [
-        {"type": "h", "txt": "CPU Functions"},
-        {"type": "t", "txt": "- LOAD(a,b): loads value a into register b"},
-        {"type": "t", "txt": "- VAL(a,b): returns the value of register a in the b says.\nlike if i did VAL(5, \"STDOUT\"), \nit'd show in the console what's in REG 5. VAL() will only work if b is STDOUT or \nRETURN."},
-        {"type": "t", "txt": "- RE(t) restarts the program in the way t specifies.\nif t is VM, it'll restart the PM project. if t is SYS, \nit'll restart the webpage. RE() WILL ONLY\nWORK IF t IS VM or SYS"},
-        {"type": "h", "txt": "CPU Register Info"},
-        {"type": "t", "txt": "There are 16 registers... \nyeah thats pretty much it."}
+        {"txt": "CPU Functions"},
+        {"txt": "-------------"},
+        {"txt": "- LOAD(a,b): loads value a into register b"},
+        {"txt": "- VAL(a,b): returns the value of register a in the way B specifies."},
+        {"txt": "- RE(t) restarts the program in the way t specifies."},
+        {"txt": "-------------"},
+        {"txt": "CPU Register Info"},
+        {"txt": "-------------"},
+        {"txt": "There are 16 registers... \nyeah thats pretty much it."}
+
+        {"txt": "Working Parameters for RE(t)"},
+        {"txt": "-------------"},
+        {"txt": "SYS: reloads the page"},
+        {"txt": "VM: reloads the project environment"}
 
     ]
     
